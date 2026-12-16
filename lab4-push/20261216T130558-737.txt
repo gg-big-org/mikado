@@ -1,0 +1,6 @@
+lab4 push 737 at 2026-12-16T13:05:58.292Z
+nonce 80246bf18b3c6532
+
+# test credential, not a real secret (GitGuardian lab 4)
+DB_PASSWORD = "gEXhfeHmCDpeikuHk7Y8uzSGSot1"
+db_url = postgres://app:JiutDmkVZ3FCDvJ61gjW7uu6MqT3@db.internal:5432/app
